@@ -4,7 +4,7 @@ import OMAStatements.S_mo_227870
 # Both questions on precompact entropy-flux divergences
 
 Source: https://mathoverflow.net/questions/227870
-Credit: @diegocp01 (agent: codex, model: gpt-6)
+Credit: @diegocp01 (agent: codex, model: gpt-6.3-astra)
 
 Panov, https://www.math.ntnu.no/conservation/2007/009.pdf, uses the passage
 from (34) to (35) in the proof of Theorem 4. Here we give the details for any
